@@ -3,7 +3,19 @@
 All notable changes to battest are documented in this file. Release tags follow
 [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.0.14] - 2026-09-22
+
+Canonical repository is the [BatchLang organization](https://github.com/BatchLang/battest).
+
+- Package metadata, installer, schema id, and docs use
+  `https://github.com/BatchLang/battest`. Security contact is
+  `BatchLang@proton.me`. tboy1337 remains the author and maintainer.
+- GitHub Action consumers should use `BatchLang/battest@v1`.
+- Standalone `battest.exe` reports company BatchLang.
+- The batch-spec submodule URL is `https://github.com/BatchLang/batch-spec.git`.
+- PyPI classifiers include Python 3.15 so `pyproject-fmt` matches the CI image.
+- Installer lint config disables E047 and W067, matching Blinter 1.1.31, and
+  quotes the release marker read from disk.
 
 Removed the CI Dependency Graph snapshot job.
 
@@ -256,6 +268,7 @@ Rust stub helper.
 - CI and `scripts/verify.py` lint first-party batch scripts with Blinter
   (`scripts/blinter.ini` for installers; default rules for `examples/`).
 
+[1.0.14]: https://github.com/BatchLang/battest/releases/tag/v1.0.14
 [1.0.13]: https://github.com/tboy1337/battest/releases/tag/v1.0.13
 [1.0.12]: https://github.com/tboy1337/battest/releases/tag/v1.0.12
 [1.0.11]: https://github.com/tboy1337/battest/releases/tag/v1.0.11
